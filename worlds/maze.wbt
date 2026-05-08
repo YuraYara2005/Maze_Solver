@@ -1,4 +1,4 @@
-#VRML_SIM R2023b utf8
+#VRML_SIM R2025a utf8
 
 EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/backgrounds/protos/TexturedBackground.proto"
 EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
@@ -19,11 +19,12 @@ Viewpoint {
 TexturedBackground {
 }
 TexturedBackgroundLight {
+  luminosity 0.5
 }
 RectangleArena {
   floorTileSize 0.25 0.25
   floorAppearance Parquetry {
-    type "light strip"
+    type "dark strip"
   }
 }
 Wall {
@@ -153,8 +154,18 @@ Wall {
   size 0.25 0.01 0.2
 }
 E-puck {
-  translation -0.430001 0.430872 0.000258709
-  rotation -0.0005859107988617203 -0.0005859107988617203 0.9999996567084767 -1.5708053071795867
+  hidden position_0_0 16.468698434088022
+  hidden position_0_1 20.91520894429461
+  hidden linearVelocity_0 0.00010430850503103653 -9.745682370879593e-07 -4.963414786356506e-07
+  hidden angularVelocity_0 4.7497226912374215e-05 0.006954948774723158 1.6339811355321857e-06
+  hidden rotation_1 0 0.9999999999999999 0 3.9023278197288493
+  hidden linearVelocity_1 0.0001390953693649139 -1.3248472814275495e-06 -4.562542488858775e-07
+  hidden angularVelocity_1 6.070625641996969e-05 0.006954860149845659 -2.4665578728293057e-06
+  hidden rotation_2 0 -1 0 4.217532284423737
+  hidden linearVelocity_2 0.00013909802268347672 -1.097977576057055e-06 -4.5274035804305605e-07
+  hidden angularVelocity_2 6.043525302055033e-05 0.0069548620122230585 -2.266449660366482e-06
+  translation -0.3045953577593185 0.1832794606186041 3.611042885767052e-05
+  rotation -0.000630996326489156 -0.18314115077193385 -0.9830864258739247 0.006821229517892184
   controller "maze"
   turretSlot [
     E-puckDistanceSensor {
